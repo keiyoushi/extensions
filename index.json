@@ -23046,13 +23046,13 @@
         "name": "Catharsis World",
         "packageName": "eu.kanade.tachiyomi.extension.es.catharsisworld",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/0793b1b/tachiyomi-es.catharsisworld-v1.6.12.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/11934d7/tachiyomi-es.catharsisworld-v1.6.13.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/es/catharsisworld/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/0793b1b/tachiyomi-es.catharsisworld-v1.6.12.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/11934d7/tachiyomi-es.catharsisworld-v1.6.13.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106012",
-        "versionName": "1.6.12",
+        "versionCode": "106013",
+        "versionName": "1.6.13",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
