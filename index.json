@@ -23213,27 +23213,6 @@
         ]
       },
       {
-        "name": "Zinmanga",
-        "packageName": "eu.kanade.tachiyomi.extension.en.zinmanga",
-        "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/0793b1b/tachiyomi-en.zinmanga-v1.6.65.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/zinmanga/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/0793b1b/tachiyomi-en.zinmanga-v1.6.65.jar"
-        },
-        "extensionLib": "1.6",
-        "versionCode": "106065",
-        "versionName": "1.6.65",
-        "contentWarning": "CONTENT_WARNING_MIXED",
-        "sources": [
-          {
-            "id": "5990114708086767078",
-            "name": "Zinmanga",
-            "language": "en",
-            "homeUrl": "https://mangazin.org"
-          }
-        ]
-      },
-      {
         "name": "ZinManga.art",
         "packageName": "eu.kanade.tachiyomi.extension.en.zinmangaart",
         "resources": {
@@ -27376,27 +27355,6 @@
         ]
       },
       {
-        "name": "Twatt",
-        "packageName": "eu.kanade.tachiyomi.extension.fr.twatt",
-        "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/b4f9106-2/tachiyomi-fr.twatt-v1.6.2.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/fr/twatt/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/b4f9106-2/tachiyomi-fr.twatt-v1.6.2.jar"
-        },
-        "extensionLib": "1.6",
-        "versionCode": "106002",
-        "versionName": "1.6.2",
-        "contentWarning": "CONTENT_WARNING_SAFE",
-        "sources": [
-          {
-            "id": "5157242904926355900",
-            "name": "Twatt",
-            "language": "fr",
-            "homeUrl": "https://twatt.fr"
-          }
-        ]
-      },
-      {
         "name": "Univers Otaku (unoriginal)",
         "packageName": "eu.kanade.tachiyomi.extension.fr.universotakust",
         "resources": {
@@ -28595,27 +28553,6 @@
             "name": "Manga Can",
             "language": "id",
             "homeUrl": "https://mangacanblog.com"
-          }
-        ]
-      },
-      {
-        "name": "Mushinook",
-        "packageName": "eu.kanade.tachiyomi.extension.id.mangakuri",
-        "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/df27a07/tachiyomi-id.mangakuri-v1.6.43.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/id/mangakuri/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/df27a07/tachiyomi-id.mangakuri-v1.6.43.jar"
-        },
-        "extensionLib": "1.6",
-        "versionCode": "106043",
-        "versionName": "1.6.43",
-        "contentWarning": "CONTENT_WARNING_NSFW",
-        "sources": [
-          {
-            "id": "8634079728231059906",
-            "name": "Mushinook",
-            "language": "id",
-            "homeUrl": "https://mushinook.org"
           }
         ]
       },
@@ -36052,27 +35989,6 @@
         ]
       },
       {
-        "name": "Starlight Scan",
-        "packageName": "eu.kanade.tachiyomi.extension.pt.starlightscan",
-        "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/b4f9106-3/tachiyomi-pt.starlightscan-v1.6.4.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/lib-multisrc/mangathemesia/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/b4f9106-3/tachiyomi-pt.starlightscan-v1.6.4.jar"
-        },
-        "extensionLib": "1.6",
-        "versionCode": "106004",
-        "versionName": "1.6.4",
-        "contentWarning": "CONTENT_WARNING_NSFW",
-        "sources": [
-          {
-            "id": "7977736050206547443",
-            "name": "Starlight Scan",
-            "language": "pt-BR",
-            "homeUrl": "https://starligthscan.com"
-          }
-        ]
-      },
-      {
         "name": "Super Ecchi",
         "packageName": "eu.kanade.tachiyomi.extension.pt.superecchi",
         "resources": {
@@ -42802,33 +42718,6 @@
             "name": "18\u6f2b\u753b",
             "language": "zh",
             "homeUrl": "https://18mh.org"
-          }
-        ]
-      },
-      {
-        "name": "FavComic",
-        "packageName": "eu.kanade.tachiyomi.extension.zh.favcomic",
-        "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/b4f9106-3/tachiyomi-zh.favcomic-v1.6.5.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/zh/favcomic/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/b4f9106-3/tachiyomi-zh.favcomic-v1.6.5.jar"
-        },
-        "extensionLib": "1.6",
-        "versionCode": "106005",
-        "versionName": "1.6.5",
-        "contentWarning": "CONTENT_WARNING_MIXED",
-        "sources": [
-          {
-            "id": "2276541741750874058",
-            "name": "\u559c\u6f2b\u6f2b\u753b",
-            "language": "zh",
-            "homeUrl": "https://www.favcomic.com",
-            "mirrorUrls": [
-              "https://www.favcomic.com",
-              "https://www.favcomic.xyz",
-              "https://www.favcomic.net",
-              "https://www.favcomic.cc"
-            ]
           }
         ]
       },
