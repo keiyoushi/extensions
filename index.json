@@ -4214,38 +4214,38 @@
         "name": "Lunar Manga",
         "packageName": "eu.kanade.tachiyomi.extension.all.lunaranime",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/0793b1b/tachiyomi-all.lunaranime-v1.6.15.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/7b78d86/tachiyomi-all.lunaranime-v1.6.16.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/lunaranime/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/0793b1b/tachiyomi-all.lunaranime-v1.6.15.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/7b78d86/tachiyomi-all.lunaranime-v1.6.16.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106015",
-        "versionName": "1.6.15",
+        "versionCode": "106016",
+        "versionName": "1.6.16",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
             "id": "5813468393870703615",
             "name": "Lunar Manga",
             "language": "all",
-            "homeUrl": "https://lunarx.to"
+            "homeUrl": "https://lunarx.cz"
           },
           {
             "id": "7328677245254276970",
             "name": "Lunar Manga",
             "language": "en",
-            "homeUrl": "https://lunarx.to"
+            "homeUrl": "https://lunarx.cz"
           },
           {
             "id": "8130073422666383933",
             "name": "Lunar Manga",
             "language": "id",
-            "homeUrl": "https://lunarx.to"
+            "homeUrl": "https://lunarx.cz"
           },
           {
             "id": "2848743514286834588",
             "name": "Lunar Manga",
             "language": "ja",
-            "homeUrl": "https://lunarx.to"
+            "homeUrl": "https://lunarx.cz"
           }
         ]
       },
