@@ -11775,20 +11775,20 @@
         "name": "Team X",
         "packageName": "eu.kanade.tachiyomi.extension.ar.teamx",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/3d10cf1/tachiyomi-ar.teamx-v1.6.36.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/4cdd894/tachiyomi-ar.teamx-v1.6.37.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ar/teamx/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/3d10cf1/tachiyomi-ar.teamx-v1.6.36.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/4cdd894/tachiyomi-ar.teamx-v1.6.37.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106036",
-        "versionName": "1.6.36",
+        "versionCode": "106037",
+        "versionName": "1.6.37",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
             "id": "4110737012647435874",
             "name": "Team X",
             "language": "ar",
-            "homeUrl": "https://olympustaff.com"
+            "homeUrl": "https://fareeqx.com"
           }
         ]
       },
@@ -12825,13 +12825,13 @@
         "name": "Bun Manga",
         "packageName": "eu.kanade.tachiyomi.extension.en.bunmanga",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/0793b1b/tachiyomi-en.bunmanga-v1.6.62.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/4cdd894/tachiyomi-en.bunmanga-v1.6.63.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/bunmanga/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/0793b1b/tachiyomi-en.bunmanga-v1.6.62.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/4cdd894/tachiyomi-en.bunmanga-v1.6.63.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106062",
-        "versionName": "1.6.62",
+        "versionCode": "106063",
+        "versionName": "1.6.63",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -13182,13 +13182,13 @@
         "name": "Comix",
         "packageName": "eu.kanade.tachiyomi.extension.en.comix",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/0793b1b/tachiyomi-en.comix-v1.6.68.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/4cdd894/tachiyomi-en.comix-v1.6.69.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/comix/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/0793b1b/tachiyomi-en.comix-v1.6.68.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/4cdd894/tachiyomi-en.comix-v1.6.69.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106068",
-        "versionName": "1.6.68",
+        "versionCode": "106069",
+        "versionName": "1.6.69",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -16678,13 +16678,13 @@
         "name": "Manga District",
         "packageName": "eu.kanade.tachiyomi.extension.en.mangadistrict",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/0793b1b/tachiyomi-en.mangadistrict-v1.6.80.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/4cdd894/tachiyomi-en.mangadistrict-v1.6.81.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/mangadistrict/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/0793b1b/tachiyomi-en.mangadistrict-v1.6.80.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/4cdd894/tachiyomi-en.mangadistrict-v1.6.81.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106080",
-        "versionName": "1.6.80",
+        "versionCode": "106081",
+        "versionName": "1.6.81",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -39175,13 +39175,13 @@
         "name": "Manga-TR",
         "packageName": "eu.kanade.tachiyomi.extension.tr.mangatr",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/b4f9106-3/tachiyomi-tr.mangatr-v1.6.28.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/4cdd894/tachiyomi-tr.mangatr-v1.6.29.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/tr/mangatr/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/b4f9106-3/tachiyomi-tr.mangatr-v1.6.28.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/4cdd894/tachiyomi-tr.mangatr-v1.6.29.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106028",
-        "versionName": "1.6.28",
+        "versionCode": "106029",
+        "versionName": "1.6.29",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
