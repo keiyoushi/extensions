@@ -42725,13 +42725,13 @@
         "name": "Guazimanhua",
         "packageName": "eu.kanade.tachiyomi.extension.zh.guazimanhua",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/b4f9106-3/tachiyomi-zh.guazimanhua-v1.6.7.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/75042c1/tachiyomi-zh.guazimanhua-v1.6.8.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/zh/guazimanhua/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/b4f9106-3/tachiyomi-zh.guazimanhua-v1.6.7.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/75042c1/tachiyomi-zh.guazimanhua-v1.6.8.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106007",
-        "versionName": "1.6.7",
+        "versionCode": "106008",
+        "versionName": "1.6.8",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
