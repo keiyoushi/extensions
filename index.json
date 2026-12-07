@@ -1256,9 +1256,9 @@
         "name": "DLsite",
         "packageName": "eu.kanade.tachiyomi.extension.all.dlsite",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/c838d42-0/tachiyomi-all.dlsite-v1.6.0.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/c9a6cff/tachiyomi-all.dlsite-v1.6.0.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/dlsite/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/c838d42-0/tachiyomi-all.dlsite-v1.6.0.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/c9a6cff/tachiyomi-all.dlsite-v1.6.0.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106000",
@@ -7766,9 +7766,9 @@
         "name": "PornPics",
         "packageName": "eu.kanade.tachiyomi.extension.all.pornpics",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/c838d42-0/tachiyomi-all.pornpics-v1.6.3.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/c9a6cff/tachiyomi-all.pornpics-v1.6.3.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/pornpics/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/c838d42-0/tachiyomi-all.pornpics-v1.6.3.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/c9a6cff/tachiyomi-all.pornpics-v1.6.3.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106003",
@@ -19782,13 +19782,13 @@
         "name": "NineHentai",
         "packageName": "eu.kanade.tachiyomi.extension.en.ninehentai",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/c838d42-1/tachiyomi-en.ninehentai-v1.6.1.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/c9a6cff/tachiyomi-en.ninehentai-v1.6.2.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/ninehentai/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/c838d42-1/tachiyomi-en.ninehentai-v1.6.1.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/c9a6cff/tachiyomi-en.ninehentai-v1.6.2.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106001",
-        "versionName": "1.6.1",
+        "versionCode": "106002",
+        "versionName": "1.6.2",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
@@ -26602,13 +26602,13 @@
         "name": "Japscan",
         "packageName": "eu.kanade.tachiyomi.extension.fr.japscan",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/c838d42-2/tachiyomi-fr.japscan-v1.6.4.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/c9a6cff/tachiyomi-fr.japscan-v1.6.5.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/fr/japscan/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/c838d42-2/tachiyomi-fr.japscan-v1.6.4.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/c9a6cff/tachiyomi-fr.japscan-v1.6.5.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106004",
-        "versionName": "1.6.4",
+        "versionCode": "106005",
+        "versionName": "1.6.5",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
