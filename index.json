@@ -16279,13 +16279,13 @@
         "name": "MadaraDex",
         "packageName": "eu.kanade.tachiyomi.extension.en.madaradex",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/c838d42-1/tachiyomi-en.madaradex-v1.6.71.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/36b742c/tachiyomi-en.madaradex-v1.6.72.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/madaradex/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/c838d42-1/tachiyomi-en.madaradex-v1.6.71.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/36b742c/tachiyomi-en.madaradex-v1.6.72.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106071",
-        "versionName": "1.6.71",
+        "versionCode": "106072",
+        "versionName": "1.6.72",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
