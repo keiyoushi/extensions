@@ -36425,13 +36425,13 @@
         "name": "XXX Yaoi",
         "packageName": "eu.kanade.tachiyomi.extension.pt.xxxyaoi",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/402e7d9-3/tachiyomi-pt.xxxyaoi-v1.6.80.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/845bdca/tachiyomi-pt.xxxyaoi-v1.6.81.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/pt/xxxyaoi/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/402e7d9-3/tachiyomi-pt.xxxyaoi-v1.6.80.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/845bdca/tachiyomi-pt.xxxyaoi-v1.6.81.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106080",
-        "versionName": "1.6.80",
+        "versionCode": "106081",
+        "versionName": "1.6.81",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
