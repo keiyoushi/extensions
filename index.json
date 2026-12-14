@@ -36534,13 +36534,13 @@
         "name": "AllHentai",
         "packageName": "eu.kanade.tachiyomi.extension.ru.allhentai",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/755aba3-3/tachiyomi-ru.allhentai-v1.6.73.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/b33ebd8/tachiyomi-ru.allhentai-v1.6.74.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ru/allhentai/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/755aba3-3/tachiyomi-ru.allhentai-v1.6.73.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/b33ebd8/tachiyomi-ru.allhentai-v1.6.74.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106073",
-        "versionName": "1.6.73",
+        "versionCode": "106074",
+        "versionName": "1.6.74",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
@@ -36832,13 +36832,13 @@
         "name": "MintManga",
         "packageName": "eu.kanade.tachiyomi.extension.ru.mintmanga",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/755aba3-3/tachiyomi-ru.mintmanga-v1.6.94.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/b33ebd8/tachiyomi-ru.mintmanga-v1.6.95.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ru/mintmanga/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/755aba3-3/tachiyomi-ru.mintmanga-v1.6.94.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/b33ebd8/tachiyomi-ru.mintmanga-v1.6.95.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106094",
-        "versionName": "1.6.94",
+        "versionCode": "106095",
+        "versionName": "1.6.95",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -36916,20 +36916,20 @@
         "name": "ReadManga",
         "packageName": "eu.kanade.tachiyomi.extension.ru.readmanga",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/755aba3-3/tachiyomi-ru.readmanga-v1.6.96.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/b33ebd8/tachiyomi-ru.readmanga-v1.6.97.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ru/readmanga/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/755aba3-3/tachiyomi-ru.readmanga-v1.6.96.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/b33ebd8/tachiyomi-ru.readmanga-v1.6.97.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106096",
-        "versionName": "1.6.96",
+        "versionCode": "106097",
+        "versionName": "1.6.97",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
             "id": "5",
             "name": "ReadManga",
             "language": "ru",
-            "homeUrl": "https://b.zazaza.me"
+            "homeUrl": "https://a.zazaza.me"
           }
         ]
       },
@@ -36958,13 +36958,13 @@
         "name": "SeiManga",
         "packageName": "eu.kanade.tachiyomi.extension.ru.seimanga",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/755aba3-3/tachiyomi-ru.seimanga-v1.6.48.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/b33ebd8/tachiyomi-ru.seimanga-v1.6.49.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ru/seimanga/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/755aba3-3/tachiyomi-ru.seimanga-v1.6.48.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/b33ebd8/tachiyomi-ru.seimanga-v1.6.49.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106048",
-        "versionName": "1.6.48",
+        "versionCode": "106049",
+        "versionName": "1.6.49",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -36979,13 +36979,13 @@
         "name": "SelfManga",
         "packageName": "eu.kanade.tachiyomi.extension.ru.selfmanga",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/755aba3-3/tachiyomi-ru.selfmanga-v1.6.70.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/b33ebd8/tachiyomi-ru.selfmanga-v1.6.71.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ru/selfmanga/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/755aba3-3/tachiyomi-ru.selfmanga-v1.6.70.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/b33ebd8/tachiyomi-ru.selfmanga-v1.6.71.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106070",
-        "versionName": "1.6.70",
+        "versionCode": "106071",
+        "versionName": "1.6.71",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -37092,13 +37092,13 @@
         "name": "Usagi",
         "packageName": "eu.kanade.tachiyomi.extension.ru.usagi",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/755aba3-3/tachiyomi-ru.usagi-v1.6.48.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/b33ebd8/tachiyomi-ru.usagi-v1.6.49.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ru/usagi/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/755aba3-3/tachiyomi-ru.usagi-v1.6.48.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/b33ebd8/tachiyomi-ru.usagi-v1.6.49.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106048",
-        "versionName": "1.6.48",
+        "versionCode": "106049",
+        "versionName": "1.6.49",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
