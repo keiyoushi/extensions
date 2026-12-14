@@ -26157,20 +26157,20 @@
         "name": "AnimeSama",
         "packageName": "eu.kanade.tachiyomi.extension.fr.animesama",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/755aba3-2/tachiyomi-fr.animesama-v1.6.3.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/6e92f2b/tachiyomi-fr.animesama-v1.6.4.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/fr/animesama/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/755aba3-2/tachiyomi-fr.animesama-v1.6.3.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/6e92f2b/tachiyomi-fr.animesama-v1.6.4.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106003",
-        "versionName": "1.6.3",
+        "versionCode": "106004",
+        "versionName": "1.6.4",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
             "id": "5104384223103778991",
             "name": "AnimeSama",
             "language": "fr",
-            "homeUrl": "https://anime-sama.to"
+            "homeUrl": "https://anime-sama.tv"
           }
         ]
       },
