@@ -41314,27 +41314,6 @@
         ]
       },
       {
-        "name": "MeTruyen18",
-        "packageName": "eu.kanade.tachiyomi.extension.vi.metruyen18sbs",
-        "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/755aba3-3/tachiyomi-vi.metruyen18sbs-v1.6.1.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/vi/metruyen18sbs/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/755aba3-3/tachiyomi-vi.metruyen18sbs-v1.6.1.jar"
-        },
-        "extensionLib": "1.6",
-        "versionCode": "106001",
-        "versionName": "1.6.1",
-        "contentWarning": "CONTENT_WARNING_NSFW",
-        "sources": [
-          {
-            "id": "8182087188634974257",
-            "name": "MeTruyen18",
-            "language": "vi",
-            "homeUrl": "https://metruyen18.sbs"
-          }
-        ]
-      },
-      {
         "name": "MiMi",
         "packageName": "eu.kanade.tachiyomi.extension.vi.mimi",
         "resources": {
@@ -41431,27 +41410,6 @@
               "https://moetruyen.net",
               "https://truyen.moe"
             ]
-          }
-        ]
-      },
-      {
-        "name": "MoeTruyenSuiCao (unoriginal)",
-        "packageName": "eu.kanade.tachiyomi.extension.vi.moetruyensuicao",
-        "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/755aba3-3/tachiyomi-vi.moetruyensuicao-v1.6.4.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/vi/moetruyensuicao/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/755aba3-3/tachiyomi-vi.moetruyensuicao-v1.6.4.jar"
-        },
-        "extensionLib": "1.6",
-        "versionCode": "106004",
-        "versionName": "1.6.4",
-        "contentWarning": "CONTENT_WARNING_MIXED",
-        "sources": [
-          {
-            "id": "7257946851767599928",
-            "name": "MoeTruyenSuiCao (unoriginal)",
-            "language": "vi",
-            "homeUrl": "https://moe.suicaodex.com"
           }
         ]
       },
@@ -42082,27 +42040,6 @@
             "name": "TruyenQQ VN",
             "language": "vi",
             "homeUrl": "https://truyenqq.com.vn"
-          }
-        ]
-      },
-      {
-        "name": "TruyenTini",
-        "packageName": "eu.kanade.tachiyomi.extension.vi.truyentini",
-        "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8ef75b/tachiyomi-vi.truyentini-v1.6.66.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/vi/truyentini/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8ef75b/tachiyomi-vi.truyentini-v1.6.66.jar"
-        },
-        "extensionLib": "1.6",
-        "versionCode": "106066",
-        "versionName": "1.6.66",
-        "contentWarning": "CONTENT_WARNING_MIXED",
-        "sources": [
-          {
-            "id": "7837268511554362907",
-            "name": "TruyenTini",
-            "language": "vi",
-            "homeUrl": "https://truyentini.net"
           }
         ]
       },
