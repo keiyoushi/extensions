@@ -36534,13 +36534,13 @@
         "name": "AllHentai",
         "packageName": "eu.kanade.tachiyomi.extension.ru.allhentai",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/b33ebd8/tachiyomi-ru.allhentai-v1.6.74.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/60aa70e/tachiyomi-ru.allhentai-v1.6.75.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ru/allhentai/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/b33ebd8/tachiyomi-ru.allhentai-v1.6.74.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/60aa70e/tachiyomi-ru.allhentai-v1.6.75.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106074",
-        "versionName": "1.6.74",
+        "versionCode": "106075",
+        "versionName": "1.6.75",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
@@ -41170,13 +41170,13 @@
         "name": "LXManga",
         "packageName": "eu.kanade.tachiyomi.extension.vi.lxhentai",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/755aba3-3/tachiyomi-vi.lxhentai-v1.6.45.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/60aa70e/tachiyomi-vi.lxhentai-v1.6.46.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/vi/lxhentai/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/755aba3-3/tachiyomi-vi.lxhentai-v1.6.45.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/60aa70e/tachiyomi-vi.lxhentai-v1.6.46.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106045",
-        "versionName": "1.6.45",
+        "versionCode": "106046",
+        "versionName": "1.6.46",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
