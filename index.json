@@ -40708,20 +40708,20 @@
         "name": "DocTruyen3Q",
         "packageName": "eu.kanade.tachiyomi.extension.vi.doctruyen3q",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/755aba3-3/tachiyomi-vi.doctruyen3q-v1.6.45.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/dc6090d/tachiyomi-vi.doctruyen3q-v1.6.46.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/vi/doctruyen3q/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/755aba3-3/tachiyomi-vi.doctruyen3q-v1.6.45.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/dc6090d/tachiyomi-vi.doctruyen3q-v1.6.46.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106045",
-        "versionName": "1.6.45",
+        "versionCode": "106046",
+        "versionName": "1.6.46",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
             "id": "6168143505244976507",
             "name": "DocTruyen3Q",
             "language": "vi",
-            "homeUrl": "https://doctruyen3qhub.club"
+            "homeUrl": "https://doctruyen3qhub.co"
           }
         ]
       },
@@ -40750,20 +40750,20 @@
         "name": "Dua Leo Truyen",
         "packageName": "eu.kanade.tachiyomi.extension.vi.dualeotruyen",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/755aba3-3/tachiyomi-vi.dualeotruyen-v1.6.42.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/dc6090d/tachiyomi-vi.dualeotruyen-v1.6.43.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/vi/dualeotruyen/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/755aba3-3/tachiyomi-vi.dualeotruyen-v1.6.42.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/dc6090d/tachiyomi-vi.dualeotruyen-v1.6.43.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106042",
-        "versionName": "1.6.42",
+        "versionCode": "106043",
+        "versionName": "1.6.43",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
             "id": "1039830224122325226",
             "name": "D\u01b0a Leo Truy\u1ec7n",
             "language": "vi",
-            "homeUrl": "https://dualeotruyentj.com"
+            "homeUrl": "https://dualeotruyenzp.com"
           }
         ]
       },
