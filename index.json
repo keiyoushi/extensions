@@ -23866,6 +23866,27 @@
         ]
       },
       {
+        "name": "EchoManga",
+        "packageName": "eu.kanade.tachiyomi.extension.es.echomanga",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/7bb9652/tachiyomi-es.echomanga-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/es/echomanga/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/7bb9652/tachiyomi-es.echomanga-v1.6.1.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "4332382897675987693",
+            "name": "EchoManga",
+            "language": "es",
+            "homeUrl": "https://echomanga.net"
+          }
+        ]
+      },
+      {
         "name": "El Vosque",
         "packageName": "eu.kanade.tachiyomi.extension.es.elvosque",
         "resources": {
@@ -24944,13 +24965,13 @@
         "name": "ManhwaShot",
         "packageName": "eu.kanade.tachiyomi.extension.es.manhwashot",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/755aba3-1/tachiyomi-es.manhwashot-v1.6.2.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/7bb9652/tachiyomi-es.manhwashot-v1.6.3.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/es/manhwashot/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/755aba3-1/tachiyomi-es.manhwashot-v1.6.2.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/7bb9652/tachiyomi-es.manhwashot-v1.6.3.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106002",
-        "versionName": "1.6.2",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -40684,6 +40705,27 @@
         ]
       },
       {
+        "name": "DeDe",
+        "packageName": "eu.kanade.tachiyomi.extension.vi.dede",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/7bb9652/tachiyomi-vi.dede-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/vi/dede/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/7bb9652/tachiyomi-vi.dede-v1.6.1.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "9145562989892633100",
+            "name": "DeDe",
+            "language": "vi",
+            "homeUrl": "https://www.dede.city"
+          }
+        ]
+      },
+      {
         "name": "Dilib",
         "packageName": "eu.kanade.tachiyomi.extension.vi.dilib",
         "resources": {
@@ -40764,6 +40806,27 @@
             "name": "D\u01b0a Leo Truy\u1ec7n",
             "language": "vi",
             "homeUrl": "https://dualeotruyenzp.com"
+          }
+        ]
+      },
+      {
+        "name": "FapManga",
+        "packageName": "eu.kanade.tachiyomi.extension.vi.fapmanga",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/7bb9652/tachiyomi-vi.fapmanga-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/vi/fapmanga/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/7bb9652/tachiyomi-vi.fapmanga-v1.6.1.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "8874628939406641898",
+            "name": "FapManga",
+            "language": "vi",
+            "homeUrl": "https://fapmanga.com"
           }
         ]
       },
