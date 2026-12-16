@@ -24751,13 +24751,13 @@
         "name": "Manga Crab",
         "packageName": "eu.kanade.tachiyomi.extension.es.mangacrab",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-1/tachiyomi-es.mangacrab-v1.6.27.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/96c98b5/tachiyomi-es.mangacrab-v1.6.28.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/es/mangacrab/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-1/tachiyomi-es.mangacrab-v1.6.27.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/96c98b5/tachiyomi-es.mangacrab-v1.6.28.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106027",
-        "versionName": "1.6.27",
+        "versionCode": "106028",
+        "versionName": "1.6.28",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -25112,13 +25112,13 @@
         "name": "MHScans",
         "packageName": "eu.kanade.tachiyomi.extension.es.mhscans",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-1/tachiyomi-es.mhscans-v1.6.72.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/96c98b5/tachiyomi-es.mhscans-v1.6.73.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/es/mhscans/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-1/tachiyomi-es.mhscans-v1.6.72.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/96c98b5/tachiyomi-es.mhscans-v1.6.73.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106072",
-        "versionName": "1.6.72",
+        "versionCode": "106073",
+        "versionName": "1.6.73",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
