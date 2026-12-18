@@ -4269,13 +4269,13 @@
         "name": "Luscious",
         "packageName": "eu.kanade.tachiyomi.extension.all.luscious",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/820900c-0/tachiyomi-all.luscious-v1.6.7.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/70994f7/tachiyomi-all.luscious-v1.6.8.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/luscious/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/820900c-0/tachiyomi-all.luscious-v1.6.7.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/70994f7/tachiyomi-all.luscious-v1.6.8.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106007",
-        "versionName": "1.6.7",
+        "versionCode": "106008",
+        "versionName": "1.6.8",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
@@ -25895,13 +25895,13 @@
         "name": "TopComicPorno",
         "packageName": "eu.kanade.tachiyomi.extension.es.topcomicporno",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/820900c-2/tachiyomi-es.topcomicporno-v1.6.65.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/70994f7/tachiyomi-es.topcomicporno-v1.6.66.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/es/topcomicporno/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/820900c-2/tachiyomi-es.topcomicporno-v1.6.65.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/70994f7/tachiyomi-es.topcomicporno-v1.6.66.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106065",
-        "versionName": "1.6.65",
+        "versionCode": "106066",
+        "versionName": "1.6.66",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
@@ -26325,13 +26325,13 @@
         "name": "Blossom Scans",
         "packageName": "eu.kanade.tachiyomi.extension.fr.blossomscans",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/820900c-2/tachiyomi-fr.blossomscans-v1.6.3.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/70994f7/tachiyomi-fr.blossomscans-v1.6.4.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/fr/blossomscans/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/820900c-2/tachiyomi-fr.blossomscans-v1.6.3.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/70994f7/tachiyomi-fr.blossomscans-v1.6.4.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106003",
-        "versionName": "1.6.3",
+        "versionCode": "106004",
+        "versionName": "1.6.4",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -27053,6 +27053,48 @@
             "name": "Mangas Origines (unoriginal)",
             "language": "fr",
             "homeUrl": "https://mangas-origines.st"
+          }
+        ]
+      },
+      {
+        "name": "Nebula Scans",
+        "packageName": "eu.kanade.tachiyomi.extension.fr.nebulascans",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/70994f7/tachiyomi-fr.nebulascans-v1.6.0.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/fr/nebulascans/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/70994f7/tachiyomi-fr.nebulascans-v1.6.0.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106000",
+        "versionName": "1.6.0",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "8514406283382264835",
+            "name": "Nebula Scans",
+            "language": "fr",
+            "homeUrl": "https://www.nebula-scans.kdns.fr"
+          }
+        ]
+      },
+      {
+        "name": "Noble Scans",
+        "packageName": "eu.kanade.tachiyomi.extension.fr.noblescans",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/70994f7/tachiyomi-fr.noblescans-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/fr/noblescans/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/70994f7/tachiyomi-fr.noblescans-v1.6.1.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "1554801063048923990",
+            "name": "Noble Scans",
+            "language": "fr",
+            "homeUrl": "https://noble-scans.com"
           }
         ]
       },
@@ -28829,20 +28871,20 @@
         "name": "MG Komik",
         "packageName": "eu.kanade.tachiyomi.extension.id.mgkomik",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/820900c-2/tachiyomi-id.mgkomik-v1.6.81.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/70994f7/tachiyomi-id.mgkomik-v1.6.82.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/id/mgkomik/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/820900c-2/tachiyomi-id.mgkomik-v1.6.81.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/70994f7/tachiyomi-id.mgkomik-v1.6.82.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106081",
-        "versionName": "1.6.81",
+        "versionCode": "106082",
+        "versionName": "1.6.82",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
             "id": "385263422541320229",
             "name": "MG Komik",
             "language": "id",
-            "homeUrl": "https://web1.mgkomik.cc"
+            "homeUrl": "https://one.mgkomik.to"
           }
         ]
       },
@@ -36895,13 +36937,13 @@
         "name": "Nude-Moon",
         "packageName": "eu.kanade.tachiyomi.extension.ru.nudemoon",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/820900c-3/tachiyomi-ru.nudemoon-v1.6.33.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/70994f7/tachiyomi-ru.nudemoon-v1.6.34.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ru/nudemoon/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/820900c-3/tachiyomi-ru.nudemoon-v1.6.33.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/70994f7/tachiyomi-ru.nudemoon-v1.6.34.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106033",
-        "versionName": "1.6.33",
+        "versionCode": "106034",
+        "versionName": "1.6.34",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
@@ -37799,6 +37841,27 @@
             "name": "Mangastep",
             "language": "th",
             "homeUrl": "https://mangastep.com"
+          }
+        ]
+      },
+      {
+        "name": "MangaSuper",
+        "packageName": "eu.kanade.tachiyomi.extension.th.mangasuper",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/70994f7/tachiyomi-th.mangasuper-v1.6.65.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/th/mangasuper/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/70994f7/tachiyomi-th.mangasuper-v1.6.65.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106065",
+        "versionName": "1.6.65",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "7112244214971016458",
+            "name": "MangaSuper",
+            "language": "th",
+            "homeUrl": "https://mangasuper.com"
           }
         ]
       },
@@ -41233,13 +41296,13 @@
         "name": "LXManga",
         "packageName": "eu.kanade.tachiyomi.extension.vi.lxhentai",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/820900c-3/tachiyomi-vi.lxhentai-v1.6.46.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/70994f7/tachiyomi-vi.lxhentai-v1.6.47.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/vi/lxhentai/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/820900c-3/tachiyomi-vi.lxhentai-v1.6.46.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/70994f7/tachiyomi-vi.lxhentai-v1.6.47.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106046",
-        "versionName": "1.6.46",
+        "versionCode": "106047",
+        "versionName": "1.6.47",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
