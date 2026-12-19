@@ -5277,13 +5277,13 @@
         "name": "MangaFire",
         "packageName": "eu.kanade.tachiyomi.extension.all.mangafire",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/8f3b1ea/tachiyomi-all.mangafire-v1.6.43.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/d39460e/tachiyomi-all.mangafire-v1.6.44.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/mangafire/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/8f3b1ea/tachiyomi-all.mangafire-v1.6.43.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/d39460e/tachiyomi-all.mangafire-v1.6.44.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106043",
-        "versionName": "1.6.43",
+        "versionCode": "106044",
+        "versionName": "1.6.44",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
