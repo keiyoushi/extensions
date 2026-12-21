@@ -349,13 +349,13 @@
         "name": "AllPornComics.co",
         "packageName": "eu.kanade.tachiyomi.extension.all.allporncomicsco",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/820900c-0/tachiyomi-all.allporncomicsco-v1.6.65.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/57de8bd/tachiyomi-all.allporncomicsco-v1.6.66.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/allporncomicsco/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/820900c-0/tachiyomi-all.allporncomicsco-v1.6.65.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/57de8bd/tachiyomi-all.allporncomicsco-v1.6.66.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106065",
-        "versionName": "1.6.65",
+        "versionCode": "106066",
+        "versionName": "1.6.66",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
@@ -3731,13 +3731,13 @@
         "name": "Koakuma",
         "packageName": "eu.kanade.tachiyomi.extension.all.koharu",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/820900c-0/tachiyomi-all.koharu-v1.6.6.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/57de8bd/tachiyomi-all.koharu-v1.6.7.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/koakuma/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/820900c-0/tachiyomi-all.koharu-v1.6.6.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/57de8bd/tachiyomi-all.koharu-v1.6.7.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106006",
-        "versionName": "1.6.6",
+        "versionCode": "106007",
+        "versionName": "1.6.7",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
@@ -4113,13 +4113,13 @@
         "name": "Luscious",
         "packageName": "eu.kanade.tachiyomi.extension.all.luscious",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/70994f7/tachiyomi-all.luscious-v1.6.8.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/57de8bd/tachiyomi-all.luscious-v1.6.9.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/luscious/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/70994f7/tachiyomi-all.luscious-v1.6.8.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/57de8bd/tachiyomi-all.luscious-v1.6.9.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106008",
-        "versionName": "1.6.8",
+        "versionCode": "106009",
+        "versionName": "1.6.9",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
@@ -7395,6 +7395,27 @@
         ]
       },
       {
+        "name": "OnlyHaven",
+        "packageName": "eu.kanade.tachiyomi.extension.all.onlyhaven",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/57de8bd/tachiyomi-all.onlyhaven-v1.6.0.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/onlyhaven/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/57de8bd/tachiyomi-all.onlyhaven-v1.6.0.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106000",
+        "versionName": "1.6.0",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "9216042300874903336",
+            "name": "OnlyHaven",
+            "language": "all",
+            "homeUrl": "https://cum.st"
+          }
+        ]
+      },
+      {
         "name": "OSOSEDKI",
         "packageName": "eu.kanade.tachiyomi.extension.all.ososedki",
         "resources": {
@@ -8463,13 +8484,13 @@
         "name": "Tappytoon",
         "packageName": "eu.kanade.tachiyomi.extension.all.tappytoon",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/822e950/tachiyomi-all.tappytoon-v1.6.5.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/57de8bd/tachiyomi-all.tappytoon-v1.6.6.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/tappytoon/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/822e950/tachiyomi-all.tappytoon-v1.6.5.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/57de8bd/tachiyomi-all.tappytoon-v1.6.6.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106005",
-        "versionName": "1.6.5",
+        "versionCode": "106006",
+        "versionName": "1.6.6",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -9108,13 +9129,13 @@
         "name": "XCOMIC",
         "packageName": "eu.kanade.tachiyomi.extension.all.xcomic",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/820900c-0/tachiyomi-all.xcomic-v1.6.11.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/57de8bd/tachiyomi-all.xcomic-v1.6.12.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/xcomic/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/820900c-0/tachiyomi-all.xcomic-v1.6.11.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/57de8bd/tachiyomi-all.xcomic-v1.6.12.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106011",
-        "versionName": "1.6.11",
+        "versionCode": "106012",
+        "versionName": "1.6.12",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -9124,9 +9145,7 @@
             "homeUrl": "https://xcomic.me",
             "mirrorUrls": [
               "https://xcomic.me",
-              "https://xcomic.net",
-              "https://comik.to",
-              "https://yona.to"
+              "https://comik.to"
             ]
           },
           {
@@ -9136,9 +9155,7 @@
             "homeUrl": "https://xcomic.me",
             "mirrorUrls": [
               "https://xcomic.me",
-              "https://xcomic.net",
-              "https://comik.to",
-              "https://yona.to"
+              "https://comik.to"
             ]
           },
           {
@@ -9148,9 +9165,7 @@
             "homeUrl": "https://xcomic.me",
             "mirrorUrls": [
               "https://xcomic.me",
-              "https://xcomic.net",
-              "https://comik.to",
-              "https://yona.to"
+              "https://comik.to"
             ]
           },
           {
@@ -9160,9 +9175,7 @@
             "homeUrl": "https://xcomic.me",
             "mirrorUrls": [
               "https://xcomic.me",
-              "https://xcomic.net",
-              "https://comik.to",
-              "https://yona.to"
+              "https://comik.to"
             ]
           },
           {
@@ -9172,9 +9185,7 @@
             "homeUrl": "https://xcomic.me",
             "mirrorUrls": [
               "https://xcomic.me",
-              "https://xcomic.net",
-              "https://comik.to",
-              "https://yona.to"
+              "https://comik.to"
             ]
           },
           {
@@ -9184,9 +9195,7 @@
             "homeUrl": "https://xcomic.me",
             "mirrorUrls": [
               "https://xcomic.me",
-              "https://xcomic.net",
-              "https://comik.to",
-              "https://yona.to"
+              "https://comik.to"
             ]
           },
           {
@@ -9196,9 +9205,7 @@
             "homeUrl": "https://xcomic.me",
             "mirrorUrls": [
               "https://xcomic.me",
-              "https://xcomic.net",
-              "https://comik.to",
-              "https://yona.to"
+              "https://comik.to"
             ]
           },
           {
@@ -9208,9 +9215,7 @@
             "homeUrl": "https://xcomic.me",
             "mirrorUrls": [
               "https://xcomic.me",
-              "https://xcomic.net",
-              "https://comik.to",
-              "https://yona.to"
+              "https://comik.to"
             ]
           },
           {
@@ -9220,9 +9225,7 @@
             "homeUrl": "https://xcomic.me",
             "mirrorUrls": [
               "https://xcomic.me",
-              "https://xcomic.net",
-              "https://comik.to",
-              "https://yona.to"
+              "https://comik.to"
             ]
           },
           {
@@ -9232,9 +9235,7 @@
             "homeUrl": "https://xcomic.me",
             "mirrorUrls": [
               "https://xcomic.me",
-              "https://xcomic.net",
-              "https://comik.to",
-              "https://yona.to"
+              "https://comik.to"
             ]
           },
           {
@@ -9244,9 +9245,7 @@
             "homeUrl": "https://xcomic.me",
             "mirrorUrls": [
               "https://xcomic.me",
-              "https://xcomic.net",
-              "https://comik.to",
-              "https://yona.to"
+              "https://comik.to"
             ]
           },
           {
@@ -9256,9 +9255,7 @@
             "homeUrl": "https://xcomic.me",
             "mirrorUrls": [
               "https://xcomic.me",
-              "https://xcomic.net",
-              "https://comik.to",
-              "https://yona.to"
+              "https://comik.to"
             ]
           },
           {
@@ -9268,9 +9265,7 @@
             "homeUrl": "https://xcomic.me",
             "mirrorUrls": [
               "https://xcomic.me",
-              "https://xcomic.net",
-              "https://comik.to",
-              "https://yona.to"
+              "https://comik.to"
             ]
           },
           {
@@ -9280,9 +9275,7 @@
             "homeUrl": "https://xcomic.me",
             "mirrorUrls": [
               "https://xcomic.me",
-              "https://xcomic.net",
-              "https://comik.to",
-              "https://yona.to"
+              "https://comik.to"
             ]
           },
           {
@@ -9292,9 +9285,7 @@
             "homeUrl": "https://xcomic.me",
             "mirrorUrls": [
               "https://xcomic.me",
-              "https://xcomic.net",
-              "https://comik.to",
-              "https://yona.to"
+              "https://comik.to"
             ]
           },
           {
@@ -9304,9 +9295,7 @@
             "homeUrl": "https://xcomic.me",
             "mirrorUrls": [
               "https://xcomic.me",
-              "https://xcomic.net",
-              "https://comik.to",
-              "https://yona.to"
+              "https://comik.to"
             ]
           },
           {
@@ -9316,9 +9305,7 @@
             "homeUrl": "https://xcomic.me",
             "mirrorUrls": [
               "https://xcomic.me",
-              "https://xcomic.net",
-              "https://comik.to",
-              "https://yona.to"
+              "https://comik.to"
             ]
           },
           {
@@ -9328,9 +9315,7 @@
             "homeUrl": "https://xcomic.me",
             "mirrorUrls": [
               "https://xcomic.me",
-              "https://xcomic.net",
-              "https://comik.to",
-              "https://yona.to"
+              "https://comik.to"
             ]
           },
           {
@@ -9340,9 +9325,7 @@
             "homeUrl": "https://xcomic.me",
             "mirrorUrls": [
               "https://xcomic.me",
-              "https://xcomic.net",
-              "https://comik.to",
-              "https://yona.to"
+              "https://comik.to"
             ]
           },
           {
@@ -9352,9 +9335,7 @@
             "homeUrl": "https://xcomic.me",
             "mirrorUrls": [
               "https://xcomic.me",
-              "https://xcomic.net",
-              "https://comik.to",
-              "https://yona.to"
+              "https://comik.to"
             ]
           },
           {
@@ -9364,9 +9345,7 @@
             "homeUrl": "https://xcomic.me",
             "mirrorUrls": [
               "https://xcomic.me",
-              "https://xcomic.net",
-              "https://comik.to",
-              "https://yona.to"
+              "https://comik.to"
             ]
           },
           {
@@ -9376,9 +9355,7 @@
             "homeUrl": "https://xcomic.me",
             "mirrorUrls": [
               "https://xcomic.me",
-              "https://xcomic.net",
-              "https://comik.to",
-              "https://yona.to"
+              "https://comik.to"
             ]
           },
           {
@@ -9388,9 +9365,7 @@
             "homeUrl": "https://xcomic.me",
             "mirrorUrls": [
               "https://xcomic.me",
-              "https://xcomic.net",
-              "https://comik.to",
-              "https://yona.to"
+              "https://comik.to"
             ]
           },
           {
@@ -9400,9 +9375,7 @@
             "homeUrl": "https://xcomic.me",
             "mirrorUrls": [
               "https://xcomic.me",
-              "https://xcomic.net",
-              "https://comik.to",
-              "https://yona.to"
+              "https://comik.to"
             ]
           },
           {
@@ -9412,9 +9385,7 @@
             "homeUrl": "https://xcomic.me",
             "mirrorUrls": [
               "https://xcomic.me",
-              "https://xcomic.net",
-              "https://comik.to",
-              "https://yona.to"
+              "https://comik.to"
             ]
           },
           {
@@ -9424,9 +9395,7 @@
             "homeUrl": "https://xcomic.me",
             "mirrorUrls": [
               "https://xcomic.me",
-              "https://xcomic.net",
-              "https://comik.to",
-              "https://yona.to"
+              "https://comik.to"
             ]
           },
           {
@@ -9436,9 +9405,7 @@
             "homeUrl": "https://xcomic.me",
             "mirrorUrls": [
               "https://xcomic.me",
-              "https://xcomic.net",
-              "https://comik.to",
-              "https://yona.to"
+              "https://comik.to"
             ]
           },
           {
@@ -9448,9 +9415,7 @@
             "homeUrl": "https://xcomic.me",
             "mirrorUrls": [
               "https://xcomic.me",
-              "https://xcomic.net",
-              "https://comik.to",
-              "https://yona.to"
+              "https://comik.to"
             ]
           },
           {
@@ -9460,9 +9425,7 @@
             "homeUrl": "https://xcomic.me",
             "mirrorUrls": [
               "https://xcomic.me",
-              "https://xcomic.net",
-              "https://comik.to",
-              "https://yona.to"
+              "https://comik.to"
             ]
           },
           {
@@ -9472,9 +9435,7 @@
             "homeUrl": "https://xcomic.me",
             "mirrorUrls": [
               "https://xcomic.me",
-              "https://xcomic.net",
-              "https://comik.to",
-              "https://yona.to"
+              "https://comik.to"
             ]
           },
           {
@@ -9484,9 +9445,7 @@
             "homeUrl": "https://xcomic.me",
             "mirrorUrls": [
               "https://xcomic.me",
-              "https://xcomic.net",
-              "https://comik.to",
-              "https://yona.to"
+              "https://comik.to"
             ]
           },
           {
@@ -9496,9 +9455,7 @@
             "homeUrl": "https://xcomic.me",
             "mirrorUrls": [
               "https://xcomic.me",
-              "https://xcomic.net",
-              "https://comik.to",
-              "https://yona.to"
+              "https://comik.to"
             ]
           },
           {
@@ -9508,9 +9465,7 @@
             "homeUrl": "https://xcomic.me",
             "mirrorUrls": [
               "https://xcomic.me",
-              "https://xcomic.net",
-              "https://comik.to",
-              "https://yona.to"
+              "https://comik.to"
             ]
           },
           {
@@ -9520,9 +9475,7 @@
             "homeUrl": "https://xcomic.me",
             "mirrorUrls": [
               "https://xcomic.me",
-              "https://xcomic.net",
-              "https://comik.to",
-              "https://yona.to"
+              "https://comik.to"
             ]
           },
           {
@@ -9532,9 +9485,7 @@
             "homeUrl": "https://xcomic.me",
             "mirrorUrls": [
               "https://xcomic.me",
-              "https://xcomic.net",
-              "https://comik.to",
-              "https://yona.to"
+              "https://comik.to"
             ]
           },
           {
@@ -9544,9 +9495,7 @@
             "homeUrl": "https://xcomic.me",
             "mirrorUrls": [
               "https://xcomic.me",
-              "https://xcomic.net",
-              "https://comik.to",
-              "https://yona.to"
+              "https://comik.to"
             ]
           },
           {
@@ -9556,9 +9505,7 @@
             "homeUrl": "https://xcomic.me",
             "mirrorUrls": [
               "https://xcomic.me",
-              "https://xcomic.net",
-              "https://comik.to",
-              "https://yona.to"
+              "https://comik.to"
             ]
           },
           {
@@ -9568,9 +9515,7 @@
             "homeUrl": "https://xcomic.me",
             "mirrorUrls": [
               "https://xcomic.me",
-              "https://xcomic.net",
-              "https://comik.to",
-              "https://yona.to"
+              "https://comik.to"
             ]
           },
           {
@@ -9580,9 +9525,7 @@
             "homeUrl": "https://xcomic.me",
             "mirrorUrls": [
               "https://xcomic.me",
-              "https://xcomic.net",
-              "https://comik.to",
-              "https://yona.to"
+              "https://comik.to"
             ]
           },
           {
@@ -9592,9 +9535,7 @@
             "homeUrl": "https://xcomic.me",
             "mirrorUrls": [
               "https://xcomic.me",
-              "https://xcomic.net",
-              "https://comik.to",
-              "https://yona.to"
+              "https://comik.to"
             ]
           },
           {
@@ -9604,9 +9545,7 @@
             "homeUrl": "https://xcomic.me",
             "mirrorUrls": [
               "https://xcomic.me",
-              "https://xcomic.net",
-              "https://comik.to",
-              "https://yona.to"
+              "https://comik.to"
             ]
           },
           {
@@ -9616,9 +9555,7 @@
             "homeUrl": "https://xcomic.me",
             "mirrorUrls": [
               "https://xcomic.me",
-              "https://xcomic.net",
-              "https://comik.to",
-              "https://yona.to"
+              "https://comik.to"
             ]
           },
           {
@@ -9628,9 +9565,7 @@
             "homeUrl": "https://xcomic.me",
             "mirrorUrls": [
               "https://xcomic.me",
-              "https://xcomic.net",
-              "https://comik.to",
-              "https://yona.to"
+              "https://comik.to"
             ]
           },
           {
@@ -9640,9 +9575,7 @@
             "homeUrl": "https://xcomic.me",
             "mirrorUrls": [
               "https://xcomic.me",
-              "https://xcomic.net",
-              "https://comik.to",
-              "https://yona.to"
+              "https://comik.to"
             ]
           },
           {
@@ -9652,9 +9585,7 @@
             "homeUrl": "https://xcomic.me",
             "mirrorUrls": [
               "https://xcomic.me",
-              "https://xcomic.net",
-              "https://comik.to",
-              "https://yona.to"
+              "https://comik.to"
             ]
           },
           {
@@ -9664,9 +9595,7 @@
             "homeUrl": "https://xcomic.me",
             "mirrorUrls": [
               "https://xcomic.me",
-              "https://xcomic.net",
-              "https://comik.to",
-              "https://yona.to"
+              "https://comik.to"
             ]
           },
           {
@@ -9676,9 +9605,7 @@
             "homeUrl": "https://xcomic.me",
             "mirrorUrls": [
               "https://xcomic.me",
-              "https://xcomic.net",
-              "https://comik.to",
-              "https://yona.to"
+              "https://comik.to"
             ]
           },
           {
@@ -9688,9 +9615,7 @@
             "homeUrl": "https://xcomic.me",
             "mirrorUrls": [
               "https://xcomic.me",
-              "https://xcomic.net",
-              "https://comik.to",
-              "https://yona.to"
+              "https://comik.to"
             ]
           },
           {
@@ -9700,9 +9625,7 @@
             "homeUrl": "https://xcomic.me",
             "mirrorUrls": [
               "https://xcomic.me",
-              "https://xcomic.net",
-              "https://comik.to",
-              "https://yona.to"
+              "https://comik.to"
             ]
           },
           {
@@ -9712,9 +9635,7 @@
             "homeUrl": "https://xcomic.me",
             "mirrorUrls": [
               "https://xcomic.me",
-              "https://xcomic.net",
-              "https://comik.to",
-              "https://yona.to"
+              "https://comik.to"
             ]
           },
           {
@@ -9724,9 +9645,7 @@
             "homeUrl": "https://xcomic.me",
             "mirrorUrls": [
               "https://xcomic.me",
-              "https://xcomic.net",
-              "https://comik.to",
-              "https://yona.to"
+              "https://comik.to"
             ]
           },
           {
@@ -9736,9 +9655,7 @@
             "homeUrl": "https://xcomic.me",
             "mirrorUrls": [
               "https://xcomic.me",
-              "https://xcomic.net",
-              "https://comik.to",
-              "https://yona.to"
+              "https://comik.to"
             ]
           },
           {
@@ -9748,9 +9665,7 @@
             "homeUrl": "https://xcomic.me",
             "mirrorUrls": [
               "https://xcomic.me",
-              "https://xcomic.net",
-              "https://comik.to",
-              "https://yona.to"
+              "https://comik.to"
             ]
           },
           {
@@ -9760,9 +9675,7 @@
             "homeUrl": "https://xcomic.me",
             "mirrorUrls": [
               "https://xcomic.me",
-              "https://xcomic.net",
-              "https://comik.to",
-              "https://yona.to"
+              "https://comik.to"
             ]
           },
           {
@@ -9772,9 +9685,7 @@
             "homeUrl": "https://xcomic.me",
             "mirrorUrls": [
               "https://xcomic.me",
-              "https://xcomic.net",
-              "https://comik.to",
-              "https://yona.to"
+              "https://comik.to"
             ]
           },
           {
@@ -9784,9 +9695,7 @@
             "homeUrl": "https://xcomic.me",
             "mirrorUrls": [
               "https://xcomic.me",
-              "https://xcomic.net",
-              "https://comik.to",
-              "https://yona.to"
+              "https://comik.to"
             ]
           },
           {
@@ -9796,9 +9705,7 @@
             "homeUrl": "https://xcomic.me",
             "mirrorUrls": [
               "https://xcomic.me",
-              "https://xcomic.net",
-              "https://comik.to",
-              "https://yona.to"
+              "https://comik.to"
             ]
           },
           {
@@ -9808,9 +9715,7 @@
             "homeUrl": "https://xcomic.me",
             "mirrorUrls": [
               "https://xcomic.me",
-              "https://xcomic.net",
-              "https://comik.to",
-              "https://yona.to"
+              "https://comik.to"
             ]
           },
           {
@@ -9820,9 +9725,7 @@
             "homeUrl": "https://xcomic.me",
             "mirrorUrls": [
               "https://xcomic.me",
-              "https://xcomic.net",
-              "https://comik.to",
-              "https://yona.to"
+              "https://comik.to"
             ]
           },
           {
@@ -9832,9 +9735,7 @@
             "homeUrl": "https://xcomic.me",
             "mirrorUrls": [
               "https://xcomic.me",
-              "https://xcomic.net",
-              "https://comik.to",
-              "https://yona.to"
+              "https://comik.to"
             ]
           },
           {
@@ -9844,9 +9745,7 @@
             "homeUrl": "https://xcomic.me",
             "mirrorUrls": [
               "https://xcomic.me",
-              "https://xcomic.net",
-              "https://comik.to",
-              "https://yona.to"
+              "https://comik.to"
             ]
           },
           {
@@ -9856,9 +9755,7 @@
             "homeUrl": "https://xcomic.me",
             "mirrorUrls": [
               "https://xcomic.me",
-              "https://xcomic.net",
-              "https://comik.to",
-              "https://yona.to"
+              "https://comik.to"
             ]
           },
           {
@@ -9868,9 +9765,7 @@
             "homeUrl": "https://xcomic.me",
             "mirrorUrls": [
               "https://xcomic.me",
-              "https://xcomic.net",
-              "https://comik.to",
-              "https://yona.to"
+              "https://comik.to"
             ]
           },
           {
@@ -9880,9 +9775,7 @@
             "homeUrl": "https://xcomic.me",
             "mirrorUrls": [
               "https://xcomic.me",
-              "https://xcomic.net",
-              "https://comik.to",
-              "https://yona.to"
+              "https://comik.to"
             ]
           },
           {
@@ -9892,9 +9785,7 @@
             "homeUrl": "https://xcomic.me",
             "mirrorUrls": [
               "https://xcomic.me",
-              "https://xcomic.net",
-              "https://comik.to",
-              "https://yona.to"
+              "https://comik.to"
             ]
           },
           {
@@ -9904,9 +9795,7 @@
             "homeUrl": "https://xcomic.me",
             "mirrorUrls": [
               "https://xcomic.me",
-              "https://xcomic.net",
-              "https://comik.to",
-              "https://yona.to"
+              "https://comik.to"
             ]
           },
           {
@@ -9916,9 +9805,7 @@
             "homeUrl": "https://xcomic.me",
             "mirrorUrls": [
               "https://xcomic.me",
-              "https://xcomic.net",
-              "https://comik.to",
-              "https://yona.to"
+              "https://comik.to"
             ]
           },
           {
@@ -9928,9 +9815,7 @@
             "homeUrl": "https://xcomic.me",
             "mirrorUrls": [
               "https://xcomic.me",
-              "https://xcomic.net",
-              "https://comik.to",
-              "https://yona.to"
+              "https://comik.to"
             ]
           },
           {
@@ -9940,9 +9825,7 @@
             "homeUrl": "https://xcomic.me",
             "mirrorUrls": [
               "https://xcomic.me",
-              "https://xcomic.net",
-              "https://comik.to",
-              "https://yona.to"
+              "https://comik.to"
             ]
           },
           {
@@ -9952,9 +9835,7 @@
             "homeUrl": "https://xcomic.me",
             "mirrorUrls": [
               "https://xcomic.me",
-              "https://xcomic.net",
-              "https://comik.to",
-              "https://yona.to"
+              "https://comik.to"
             ]
           },
           {
@@ -9964,9 +9845,7 @@
             "homeUrl": "https://xcomic.me",
             "mirrorUrls": [
               "https://xcomic.me",
-              "https://xcomic.net",
-              "https://comik.to",
-              "https://yona.to"
+              "https://comik.to"
             ]
           },
           {
@@ -9976,9 +9855,7 @@
             "homeUrl": "https://xcomic.me",
             "mirrorUrls": [
               "https://xcomic.me",
-              "https://xcomic.net",
-              "https://comik.to",
-              "https://yona.to"
+              "https://comik.to"
             ]
           },
           {
@@ -9988,9 +9865,7 @@
             "homeUrl": "https://xcomic.me",
             "mirrorUrls": [
               "https://xcomic.me",
-              "https://xcomic.net",
-              "https://comik.to",
-              "https://yona.to"
+              "https://comik.to"
             ]
           },
           {
@@ -10000,9 +9875,7 @@
             "homeUrl": "https://xcomic.me",
             "mirrorUrls": [
               "https://xcomic.me",
-              "https://xcomic.net",
-              "https://comik.to",
-              "https://yona.to"
+              "https://comik.to"
             ]
           },
           {
@@ -10012,9 +9885,7 @@
             "homeUrl": "https://xcomic.me",
             "mirrorUrls": [
               "https://xcomic.me",
-              "https://xcomic.net",
-              "https://comik.to",
-              "https://yona.to"
+              "https://comik.to"
             ]
           },
           {
@@ -10024,9 +9895,7 @@
             "homeUrl": "https://xcomic.me",
             "mirrorUrls": [
               "https://xcomic.me",
-              "https://xcomic.net",
-              "https://comik.to",
-              "https://yona.to"
+              "https://comik.to"
             ]
           },
           {
@@ -10036,9 +9905,7 @@
             "homeUrl": "https://xcomic.me",
             "mirrorUrls": [
               "https://xcomic.me",
-              "https://xcomic.net",
-              "https://comik.to",
-              "https://yona.to"
+              "https://comik.to"
             ]
           }
         ]
@@ -13152,13 +13019,13 @@
         "name": "Coolmic",
         "packageName": "eu.kanade.tachiyomi.extension.en.coolmic",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/820900c-0/tachiyomi-en.coolmic-v1.6.3.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/57de8bd/tachiyomi-en.coolmic-v1.6.4.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/coolmic/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/820900c-0/tachiyomi-en.coolmic-v1.6.3.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/57de8bd/tachiyomi-en.coolmic-v1.6.4.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106003",
-        "versionName": "1.6.3",
+        "versionCode": "106004",
+        "versionName": "1.6.4",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -13166,6 +13033,27 @@
             "name": "Coolmic",
             "language": "en",
             "homeUrl": "https://coolmic.me"
+          }
+        ]
+      },
+      {
+        "name": "Crunchyroll Manga",
+        "packageName": "eu.kanade.tachiyomi.extension.en.crunchyrollmanga",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/57de8bd/tachiyomi-en.crunchyrollmanga-v1.6.0.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/crunchyrollmanga/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/57de8bd/tachiyomi-en.crunchyrollmanga-v1.6.0.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106000",
+        "versionName": "1.6.0",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "2934265789747632994",
+            "name": "Crunchyroll Manga",
+            "language": "en",
+            "homeUrl": "https://www.crunchyroll.com"
           }
         ]
       },
@@ -23518,13 +23406,13 @@
         "name": "Code Arc Mangas",
         "packageName": "eu.kanade.tachiyomi.extension.es.codearc",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/820900c-1/tachiyomi-es.codearc-v1.6.4.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/57de8bd/tachiyomi-es.codearc-v1.6.5.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/es/codearc/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/820900c-1/tachiyomi-es.codearc-v1.6.4.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/57de8bd/tachiyomi-es.codearc-v1.6.5.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106004",
-        "versionName": "1.6.4",
+        "versionCode": "106005",
+        "versionName": "1.6.5",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
@@ -27426,23 +27314,23 @@
         ]
       },
       {
-        "name": "Ainz Scans ID",
+        "name": "Ainz Scans",
         "packageName": "eu.kanade.tachiyomi.extension.id.ainzscansid",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/820900c-2/tachiyomi-id.ainzscansid-v1.6.8.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/57de8bd/tachiyomi-id.ainzscansid-v1.6.9.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/id/ainzscansid/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/820900c-2/tachiyomi-id.ainzscansid-v1.6.8.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/57de8bd/tachiyomi-id.ainzscansid-v1.6.9.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106008",
-        "versionName": "1.6.8",
+        "versionCode": "106009",
+        "versionName": "1.6.9",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
             "id": "6828652413569586396",
-            "name": "Ainz Scans ID",
+            "name": "Ainz Scans",
             "language": "id",
-            "homeUrl": "https://v3.ainzscans01.com"
+            "homeUrl": "https://v1.ainzscans.uk"
           }
         ]
       },
@@ -27749,20 +27637,20 @@
         "name": "DreamTeams Scans",
         "packageName": "eu.kanade.tachiyomi.extension.id.dreamteamsscans",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/820900c-2/tachiyomi-id.dreamteamsscans-v1.6.7.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/57de8bd/tachiyomi-id.dreamteamsscans-v1.6.9.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/id/dreamteamsscans/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/820900c-2/tachiyomi-id.dreamteamsscans-v1.6.7.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/57de8bd/tachiyomi-id.dreamteamsscans-v1.6.9.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106007",
-        "versionName": "1.6.7",
+        "versionCode": "106009",
+        "versionName": "1.6.9",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
             "id": "4473891485969679132",
             "name": "DreamTeams Scans",
             "language": "id",
-            "homeUrl": "https://dreamteams.space"
+            "homeUrl": "https://dreamteams.ink"
           }
         ]
       },
@@ -28127,20 +28015,20 @@
         "name": "KomikIndoID",
         "packageName": "eu.kanade.tachiyomi.extension.id.komikindoid",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/820900c-2/tachiyomi-id.komikindoid-v1.6.4.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/57de8bd/tachiyomi-id.komikindoid-v1.6.5.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/id/komikindoid/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/820900c-2/tachiyomi-id.komikindoid-v1.6.4.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/57de8bd/tachiyomi-id.komikindoid-v1.6.5.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106004",
-        "versionName": "1.6.4",
+        "versionCode": "106005",
+        "versionName": "1.6.5",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
             "id": "5384836574731339537",
             "name": "KomikIndoID",
             "language": "id",
-            "homeUrl": "https://komikindo.ch"
+            "homeUrl": "https://komikindo.sh"
           }
         ]
       },
@@ -29055,13 +28943,13 @@
         "name": "Roseveil",
         "packageName": "eu.kanade.tachiyomi.extension.id.roseveil",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/820900c-2/tachiyomi-id.roseveil-v1.6.7.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/57de8bd/tachiyomi-id.roseveil-v1.6.8.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/id/roseveil/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/820900c-2/tachiyomi-id.roseveil-v1.6.7.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/57de8bd/tachiyomi-id.roseveil-v1.6.8.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106007",
-        "versionName": "1.6.7",
+        "versionCode": "106008",
+        "versionName": "1.6.8",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -29290,13 +29178,13 @@
         "name": "Soul Scans",
         "packageName": "eu.kanade.tachiyomi.extension.id.soulscans",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/820900c-2/tachiyomi-id.soulscans-v1.6.10.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/57de8bd/tachiyomi-id.soulscans-v1.6.11.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/id/soulscans/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/820900c-2/tachiyomi-id.soulscans-v1.6.10.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/57de8bd/tachiyomi-id.soulscans-v1.6.11.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106010",
-        "versionName": "1.6.10",
+        "versionCode": "106011",
+        "versionName": "1.6.11",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -32661,23 +32549,23 @@
         ]
       },
       {
-        "name": "RawNaver",
+        "name": "KissRaw",
         "packageName": "eu.kanade.tachiyomi.extension.ja.rawxz",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/820900c-2/tachiyomi-ja.rawxz-v1.6.5.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/57de8bd/tachiyomi-ja.rawxz-v1.6.6.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/miuraw/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/820900c-2/tachiyomi-ja.rawxz-v1.6.5.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/57de8bd/tachiyomi-ja.rawxz-v1.6.6.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106005",
-        "versionName": "1.6.5",
+        "versionCode": "106006",
+        "versionName": "1.6.6",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
             "id": "7950551186567193810",
-            "name": "RawNaver",
+            "name": "KissRaw",
             "language": "ja",
-            "homeUrl": "https://rawnaver.com"
+            "homeUrl": "https://kissraw.com"
           }
         ]
       },
@@ -35370,13 +35258,13 @@
         "name": "Monte Tai",
         "packageName": "eu.kanade.tachiyomi.extension.pt.montetai",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/820900c-3/tachiyomi-pt.montetai-v1.6.70.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/57de8bd/tachiyomi-pt.montetai-v1.6.71.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/pt/montetai/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/820900c-3/tachiyomi-pt.montetai-v1.6.70.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/57de8bd/tachiyomi-pt.montetai-v1.6.71.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106070",
-        "versionName": "1.6.70",
+        "versionCode": "106071",
+        "versionName": "1.6.71",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -42468,13 +42356,13 @@
         "name": "BILIBILI MANGA",
         "packageName": "eu.kanade.tachiyomi.extension.zh.bilibilimanga",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/820900c-3/tachiyomi-zh.bilibilimanga-v1.6.0.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/57de8bd/tachiyomi-zh.bilibilimanga-v1.6.1.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/zh/bilibilimanga/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/820900c-3/tachiyomi-zh.bilibilimanga-v1.6.0.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/57de8bd/tachiyomi-zh.bilibilimanga-v1.6.1.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106000",
-        "versionName": "1.6.0",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -42747,6 +42635,33 @@
             "name": "18\u6f2b\u753b",
             "language": "zh",
             "homeUrl": "https://18mh.org"
+          }
+        ]
+      },
+      {
+        "name": "Kutoon",
+        "packageName": "eu.kanade.tachiyomi.extension.zh.favcomic",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/57de8bd/tachiyomi-zh.favcomic-v1.6.6.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/zh/kutoon/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/57de8bd/tachiyomi-zh.favcomic-v1.6.6.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106006",
+        "versionName": "1.6.6",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "8188863535950556752",
+            "name": "\u5495\u549a\u6f2b\u753b",
+            "language": "zh",
+            "homeUrl": "https://www.kutoon.com"
+          },
+          {
+            "id": "3874256377332050007",
+            "name": "\u5495\u549a\u6f2b\u756b",
+            "language": "zh-Hant",
+            "homeUrl": "https://www.kutoon.com"
           }
         ]
       },
@@ -44096,13 +44011,13 @@
         "name": "177Manhua",
         "packageName": "eu.kanade.tachiyomi.extension.zh.yiqiqimanhua",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/820900c-3/tachiyomi-zh.yiqiqimanhua-v1.6.1.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/57de8bd/tachiyomi-zh.yiqiqimanhua-v1.6.2.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/zh/yiqiqimanhua/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/820900c-3/tachiyomi-zh.yiqiqimanhua-v1.6.1.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/57de8bd/tachiyomi-zh.yiqiqimanhua-v1.6.2.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106001",
-        "versionName": "1.6.1",
+        "versionCode": "106002",
+        "versionName": "1.6.2",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
