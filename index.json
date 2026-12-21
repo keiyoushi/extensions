@@ -3710,20 +3710,20 @@
         "name": "Kodoku Studio",
         "packageName": "eu.kanade.tachiyomi.extension.all.kodokustudio",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/820900c-0/tachiyomi-all.kodokustudio-v1.6.58.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/3b0a5e2/tachiyomi-all.kodokustudio-v1.6.59.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/kodokustudio/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/820900c-0/tachiyomi-all.kodokustudio-v1.6.58.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/3b0a5e2/tachiyomi-all.kodokustudio-v1.6.59.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106058",
-        "versionName": "1.6.58",
+        "versionCode": "106059",
+        "versionName": "1.6.59",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
             "id": "4730948540511990292",
             "name": "Kodoku Studio",
             "language": "all",
-            "homeUrl": "https://kodokueasyaccess.com"
+            "homeUrl": "https://kodokustudio.com"
           }
         ]
       },
@@ -10226,13 +10226,13 @@
         "name": "YellowNote",
         "packageName": "eu.kanade.tachiyomi.extension.all.yellownote",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/820900c-0/tachiyomi-all.yellownote-v1.6.2.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/3b0a5e2/tachiyomi-all.yellownote-v1.6.3.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/yellownote/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/820900c-0/tachiyomi-all.yellownote-v1.6.2.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/3b0a5e2/tachiyomi-all.yellownote-v1.6.3.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106002",
-        "versionName": "1.6.2",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
@@ -10571,13 +10571,13 @@
         "name": "Azora",
         "packageName": "eu.kanade.tachiyomi.extension.ar.azora",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/822e950/tachiyomi-ar.azora-v1.6.76.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/3b0a5e2/tachiyomi-ar.azora-v1.6.77.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ar/azora/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/822e950/tachiyomi-ar.azora-v1.6.76.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/3b0a5e2/tachiyomi-ar.azora-v1.6.77.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106076",
-        "versionName": "1.6.76",
+        "versionCode": "106077",
+        "versionName": "1.6.77",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -12090,13 +12090,13 @@
         "name": "Vortex Scans",
         "packageName": "eu.kanade.tachiyomi.extension.en.arvenscans",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/822e950/tachiyomi-en.arvenscans-v1.6.92.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/3b0a5e2/tachiyomi-en.arvenscans-v1.6.93.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/vortexscans/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/822e950/tachiyomi-en.arvenscans-v1.6.92.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/3b0a5e2/tachiyomi-en.arvenscans-v1.6.93.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106092",
-        "versionName": "1.6.92",
+        "versionCode": "106093",
+        "versionName": "1.6.93",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -14825,13 +14825,13 @@
         "name": "Hijala Scans",
         "packageName": "eu.kanade.tachiyomi.extension.en.hijalascans",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/822e950/tachiyomi-en.hijalascans-v1.6.30.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/3b0a5e2/tachiyomi-en.hijalascans-v1.6.31.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/hijalascans/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/822e950/tachiyomi-en.hijalascans-v1.6.30.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/3b0a5e2/tachiyomi-en.hijalascans-v1.6.31.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106030",
-        "versionName": "1.6.30",
+        "versionCode": "106031",
+        "versionName": "1.6.31",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -15062,13 +15062,13 @@
         "name": "Hive Scans",
         "packageName": "eu.kanade.tachiyomi.extension.en.infernalvoidscans",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/822e950/tachiyomi-en.infernalvoidscans-v1.6.74.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/3b0a5e2/tachiyomi-en.infernalvoidscans-v1.6.75.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/hivescans/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/822e950/tachiyomi-en.infernalvoidscans-v1.6.74.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/3b0a5e2/tachiyomi-en.infernalvoidscans-v1.6.75.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106074",
-        "versionName": "1.6.74",
+        "versionCode": "106075",
+        "versionName": "1.6.75",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -19741,13 +19741,13 @@
         "name": "Nyx Scans",
         "packageName": "eu.kanade.tachiyomi.extension.en.nyxscans",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/822e950/tachiyomi-en.nyxscans-v1.6.34.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/3b0a5e2/tachiyomi-en.nyxscans-v1.6.35.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/nyxscans/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/822e950/tachiyomi-en.nyxscans-v1.6.34.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/3b0a5e2/tachiyomi-en.nyxscans-v1.6.35.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106034",
-        "versionName": "1.6.34",
+        "versionCode": "106035",
+        "versionName": "1.6.35",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -20014,13 +20014,13 @@
         "name": "Orion Scans",
         "packageName": "eu.kanade.tachiyomi.extension.en.orionscans",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/822e950/tachiyomi-en.orionscans-v1.6.30.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/3b0a5e2/tachiyomi-en.orionscans-v1.6.31.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/orionscans/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/822e950/tachiyomi-en.orionscans-v1.6.30.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/3b0a5e2/tachiyomi-en.orionscans-v1.6.31.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106030",
-        "versionName": "1.6.30",
+        "versionCode": "106031",
+        "versionName": "1.6.31",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -21211,13 +21211,13 @@
         "name": "Sana Scans",
         "packageName": "eu.kanade.tachiyomi.extension.en.sanascans",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/822e950/tachiyomi-en.sanascans-v1.6.30.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/3b0a5e2/tachiyomi-en.sanascans-v1.6.31.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/sanascans/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/822e950/tachiyomi-en.sanascans-v1.6.30.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/3b0a5e2/tachiyomi-en.sanascans-v1.6.31.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106030",
-        "versionName": "1.6.30",
+        "versionCode": "106031",
+        "versionName": "1.6.31",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -31722,6 +31722,27 @@
             "name": "MangaRaw",
             "language": "ja",
             "homeUrl": "https://mangaraw.co.uk"
+          }
+        ]
+      },
+      {
+        "name": "Mangaraw.ai",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.mangarawai",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/3b0a5e2/tachiyomi-ja.mangarawai-v1.6.0.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/mangarawai/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/3b0a5e2/tachiyomi-ja.mangarawai-v1.6.0.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106000",
+        "versionName": "1.6.0",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "2961776281695568757",
+            "name": "Mangaraw.ai",
+            "language": "ja",
+            "homeUrl": "https://mangaraw.ai"
           }
         ]
       },
