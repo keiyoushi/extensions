@@ -24360,13 +24360,13 @@
         "name": "Manga Crab",
         "packageName": "eu.kanade.tachiyomi.extension.es.mangacrab",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/0a06b5f-1/tachiyomi-es.mangacrab-v1.6.29.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/017bc34/tachiyomi-es.mangacrab-v1.6.30.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/es/mangacrab/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/0a06b5f-1/tachiyomi-es.mangacrab-v1.6.29.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/017bc34/tachiyomi-es.mangacrab-v1.6.30.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106029",
-        "versionName": "1.6.29",
+        "versionCode": "106030",
+        "versionName": "1.6.30",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
