@@ -5154,13 +5154,13 @@
         "name": "MangaFire",
         "packageName": "eu.kanade.tachiyomi.extension.all.mangafire",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/216ab6d/tachiyomi-all.mangafire-v1.6.44.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/80bf780/tachiyomi-all.mangafire-v1.6.45.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/mangafire/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/216ab6d/tachiyomi-all.mangafire-v1.6.44.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/80bf780/tachiyomi-all.mangafire-v1.6.45.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106044",
-        "versionName": "1.6.44",
+        "versionCode": "106045",
+        "versionName": "1.6.45",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -9207,13 +9207,13 @@
         "name": "XCOMIC",
         "packageName": "eu.kanade.tachiyomi.extension.all.xcomic",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/0a06b5f-0/tachiyomi-all.xcomic-v1.6.12.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/80bf780/tachiyomi-all.xcomic-v1.6.13.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/xcomic/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/0a06b5f-0/tachiyomi-all.xcomic-v1.6.12.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/80bf780/tachiyomi-all.xcomic-v1.6.13.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106012",
-        "versionName": "1.6.12",
+        "versionCode": "106013",
+        "versionName": "1.6.13",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -15665,13 +15665,13 @@
         "name": "Komix",
         "packageName": "eu.kanade.tachiyomi.extension.en.komix",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/0a06b5f-1/tachiyomi-en.komix-v1.6.3.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/80bf780/tachiyomi-en.komix-v1.6.4.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/komix/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/0a06b5f-1/tachiyomi-en.komix-v1.6.3.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/80bf780/tachiyomi-en.komix-v1.6.4.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106003",
-        "versionName": "1.6.3",
+        "versionCode": "106004",
+        "versionName": "1.6.4",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -19686,6 +19686,27 @@
             "name": "Nortverse",
             "language": "en",
             "homeUrl": "https://nortverse.com"
+          }
+        ]
+      },
+      {
+        "name": "Novatoon",
+        "packageName": "eu.kanade.tachiyomi.extension.en.novatoon",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/80bf780/tachiyomi-en.novatoon-v1.6.2.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/novatoon/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/80bf780/tachiyomi-en.novatoon-v1.6.2.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106002",
+        "versionName": "1.6.2",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "3254222168243176446",
+            "name": "Novatoon",
+            "language": "en",
+            "homeUrl": "https://novatoon.com"
           }
         ]
       },
@@ -23931,13 +23952,13 @@
         "name": "Ikigai Mangas",
         "packageName": "eu.kanade.tachiyomi.extension.es.ikigaimangas",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/49a1958/tachiyomi-es.ikigaimangas-v1.6.46.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/80bf780/tachiyomi-es.ikigaimangas-v1.6.47.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/es/ikigaimangas/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/49a1958/tachiyomi-es.ikigaimangas-v1.6.46.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/80bf780/tachiyomi-es.ikigaimangas-v1.6.47.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106046",
-        "versionName": "1.6.46",
+        "versionCode": "106047",
+        "versionName": "1.6.47",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
