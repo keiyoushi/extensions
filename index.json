@@ -3401,13 +3401,13 @@
         "name": "Honeytoon",
         "packageName": "eu.kanade.tachiyomi.extension.all.honeytoon",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/0a06b5f-0/tachiyomi-all.honeytoon-v1.6.2.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/40e9b65/tachiyomi-all.honeytoon-v1.6.3.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/honeytoon/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/0a06b5f-0/tachiyomi-all.honeytoon-v1.6.2.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/40e9b65/tachiyomi-all.honeytoon-v1.6.3.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106002",
-        "versionName": "1.6.2",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -3626,13 +3626,13 @@
         "name": "Jago Dibuja",
         "packageName": "eu.kanade.tachiyomi.extension.all.jagodibuja",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/9b6656f-0/tachiyomi-all.jagodibuja-v1.6.1.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/40e9b65/tachiyomi-all.jagodibuja-v1.6.2.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/jagodibuja/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/9b6656f-0/tachiyomi-all.jagodibuja-v1.6.1.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/40e9b65/tachiyomi-all.jagodibuja-v1.6.2.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106001",
-        "versionName": "1.6.1",
+        "versionCode": "106002",
+        "versionName": "1.6.2",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -10931,13 +10931,13 @@
         "name": "Despair Manga",
         "packageName": "eu.kanade.tachiyomi.extension.ar.despairmanga",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/0a06b5f-0/tachiyomi-ar.despairmanga-v1.6.3.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/40e9b65/tachiyomi-ar.despairmanga-v1.6.4.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ar/despairmanga/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/0a06b5f-0/tachiyomi-ar.despairmanga-v1.6.3.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/40e9b65/tachiyomi-ar.despairmanga-v1.6.4.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106003",
-        "versionName": "1.6.3",
+        "versionCode": "106004",
+        "versionName": "1.6.4",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -15122,20 +15122,20 @@
         "name": "ToonHey",
         "packageName": "eu.kanade.tachiyomi.extension.en.heytoon",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/0a06b5f-0/tachiyomi-en.heytoon-v1.6.1.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/40e9b65/tachiyomi-en.heytoon-v1.6.2.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/heytoon/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/0a06b5f-0/tachiyomi-en.heytoon-v1.6.1.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/40e9b65/tachiyomi-en.heytoon-v1.6.2.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106001",
-        "versionName": "1.6.1",
+        "versionCode": "106002",
+        "versionName": "1.6.2",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
             "id": "5192468917881435636",
             "name": "ToonHey",
             "language": "en",
-            "homeUrl": "https://toonhey.com"
+            "homeUrl": "https://toonhey.net"
           }
         ]
       },
@@ -27236,20 +27236,20 @@
         "name": "Nebula Scans",
         "packageName": "eu.kanade.tachiyomi.extension.fr.nebulascans",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/1284757-1/tachiyomi-fr.nebulascans-v1.6.1.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/40e9b65/tachiyomi-fr.nebulascans-v1.6.2.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/fr/nebulascans/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/1284757-1/tachiyomi-fr.nebulascans-v1.6.1.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/40e9b65/tachiyomi-fr.nebulascans-v1.6.2.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106001",
-        "versionName": "1.6.1",
+        "versionCode": "106002",
+        "versionName": "1.6.2",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
             "id": "8514406283382264835",
             "name": "Nebula Scans",
             "language": "fr",
-            "homeUrl": "https://www.nebula-scans.kdns.fr"
+            "homeUrl": "https://nebula-scans.com"
           }
         ]
       },
