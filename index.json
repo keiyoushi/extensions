@@ -11820,13 +11820,13 @@
         "name": "Rocks Manga",
         "packageName": "eu.kanade.tachiyomi.extension.ar.rocksmanga",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f48644d/tachiyomi-ar.rocksmanga-v1.6.63.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/79b9d04/tachiyomi-ar.rocksmanga-v1.6.64.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ar/rocksmanga/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f48644d/tachiyomi-ar.rocksmanga-v1.6.63.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/79b9d04/tachiyomi-ar.rocksmanga-v1.6.64.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106063",
-        "versionName": "1.6.63",
+        "versionCode": "106064",
+        "versionName": "1.6.64",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
