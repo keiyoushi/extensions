@@ -812,13 +812,13 @@
         "name": "Comico.moe",
         "packageName": "eu.kanade.tachiyomi.extension.all.comicomoe",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/1284757-0/tachiyomi-all.comicomoe-v1.6.2.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/ef55299/tachiyomi-all.comicomoe-v1.6.3.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/comicomoe/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/1284757-0/tachiyomi-all.comicomoe-v1.6.2.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/ef55299/tachiyomi-all.comicomoe-v1.6.3.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106002",
-        "versionName": "1.6.2",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -8019,6 +8019,75 @@
         ]
       },
       {
+        "name": "Pratilipi Comics",
+        "packageName": "eu.kanade.tachiyomi.extension.all.pratilipicomics",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/ef55299/tachiyomi-all.pratilipicomics-v1.6.0.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/pratilipicomics/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/ef55299/tachiyomi-all.pratilipicomics-v1.6.0.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106000",
+        "versionName": "1.6.0",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "5112988955482516185",
+            "name": "Pratilipi Comics",
+            "language": "hi",
+            "homeUrl": "https://pratilipicomics.com"
+          },
+          {
+            "id": "3754657473776987470",
+            "name": "Pratilipi Comics",
+            "language": "en",
+            "homeUrl": "https://pratilipicomics.com"
+          },
+          {
+            "id": "3981875838666564765",
+            "name": "Pratilipi Comics",
+            "language": "mr",
+            "homeUrl": "https://pratilipicomics.com"
+          },
+          {
+            "id": "9212102179628781865",
+            "name": "Pratilipi Comics",
+            "language": "ta",
+            "homeUrl": "https://pratilipicomics.com"
+          },
+          {
+            "id": "1701510922719247909",
+            "name": "Pratilipi Comics",
+            "language": "te",
+            "homeUrl": "https://pratilipicomics.com"
+          },
+          {
+            "id": "1840525682337374166",
+            "name": "Pratilipi Comics",
+            "language": "gu",
+            "homeUrl": "https://pratilipicomics.com"
+          },
+          {
+            "id": "5701665006603005373",
+            "name": "Pratilipi Comics",
+            "language": "bn",
+            "homeUrl": "https://pratilipicomics.com"
+          },
+          {
+            "id": "2627258084455460360",
+            "name": "Pratilipi Comics",
+            "language": "kn",
+            "homeUrl": "https://pratilipicomics.com"
+          },
+          {
+            "id": "5028031817559266795",
+            "name": "Pratilipi Comics",
+            "language": "ml",
+            "homeUrl": "https://pratilipicomics.com"
+          }
+        ]
+      },
+      {
         "name": "Project Suki",
         "packageName": "eu.kanade.tachiyomi.extension.all.projectsuki",
         "resources": {
@@ -10622,13 +10691,13 @@
         "name": "YSK Comics",
         "packageName": "eu.kanade.tachiyomi.extension.all.yskcomics",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/9b6656f-0/tachiyomi-all.yskcomics-v1.6.4.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/ef55299/tachiyomi-all.yskcomics-v1.6.5.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/yskcomics/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/9b6656f-0/tachiyomi-all.yskcomics-v1.6.4.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/ef55299/tachiyomi-all.yskcomics-v1.6.5.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106004",
-        "versionName": "1.6.4",
+        "versionCode": "106005",
+        "versionName": "1.6.5",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -12861,14 +12930,14 @@
         "name": "BatCave",
         "packageName": "eu.kanade.tachiyomi.extension.en.batcave",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/9b6656f-0/tachiyomi-en.batcave-v1.6.14.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/ef55299/tachiyomi-en.batcave-v1.6.15.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/batcave/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/9b6656f-0/tachiyomi-en.batcave-v1.6.14.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/ef55299/tachiyomi-en.batcave-v1.6.15.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106014",
-        "versionName": "1.6.14",
-        "contentWarning": "CONTENT_WARNING_SAFE",
+        "versionCode": "106015",
+        "versionName": "1.6.15",
+        "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
             "id": "7422099479605463706",
@@ -22871,6 +22940,27 @@
         ]
       },
       {
+        "name": "UnderDogs Scans",
+        "packageName": "eu.kanade.tachiyomi.extension.en.underdogsscans",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/ef55299/tachiyomi-en.underdogsscans-v1.6.0.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/underdogsscans/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/ef55299/tachiyomi-en.underdogsscans-v1.6.0.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106000",
+        "versionName": "1.6.0",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "2129925598322600624",
+            "name": "UnderDogs Scans",
+            "language": "en",
+            "homeUrl": "https://underdogsscan.com"
+          }
+        ]
+      },
+      {
         "name": "Valir Scans",
         "packageName": "eu.kanade.tachiyomi.extension.en.valirscans",
         "resources": {
@@ -23304,13 +23394,13 @@
         "name": "XoManga",
         "packageName": "eu.kanade.tachiyomi.extension.en.xomanga",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/0a06b5f-1/tachiyomi-en.xomanga-v1.6.4.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/ef55299/tachiyomi-en.xomanga-v1.6.5.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/xomanga/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/0a06b5f-1/tachiyomi-en.xomanga-v1.6.4.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/ef55299/tachiyomi-en.xomanga-v1.6.5.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106004",
-        "versionName": "1.6.4",
+        "versionCode": "106005",
+        "versionName": "1.6.5",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -24750,13 +24840,13 @@
         "name": "Kumanga",
         "packageName": "eu.kanade.tachiyomi.extension.es.kumanga",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f48644d/tachiyomi-es.kumanga-v1.6.9.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/ef55299/tachiyomi-es.kumanga-v1.6.10.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/es/kumanga/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f48644d/tachiyomi-es.kumanga-v1.6.9.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/ef55299/tachiyomi-es.kumanga-v1.6.10.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106009",
-        "versionName": "1.6.9",
+        "versionCode": "106010",
+        "versionName": "1.6.10",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -38457,6 +38547,27 @@
         ]
       },
       {
+        "name": "Bkkmanga",
+        "packageName": "eu.kanade.tachiyomi.extension.th.bkkmanga",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/ef55299/tachiyomi-th.bkkmanga-v1.6.69.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/th/bkkmanga/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/ef55299/tachiyomi-th.bkkmanga-v1.6.69.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106069",
+        "versionName": "1.6.69",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "8087490071554603231",
+            "name": "Bkkmanga",
+            "language": "th",
+            "homeUrl": "https://bkkmanga.com"
+          }
+        ]
+      },
+      {
         "name": "BocchiManga",
         "packageName": "eu.kanade.tachiyomi.extension.th.bocchimanga",
         "resources": {
@@ -40938,13 +41049,13 @@
         "name": "Merlin Shoujo",
         "packageName": "eu.kanade.tachiyomi.extension.tr.merlinshoujo",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/1284757-1/tachiyomi-tr.merlinshoujo-v1.6.31.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/ef55299/tachiyomi-tr.merlinshoujo-v1.6.32.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/tr/merlinshoujo/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/1284757-1/tachiyomi-tr.merlinshoujo-v1.6.31.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/ef55299/tachiyomi-tr.merlinshoujo-v1.6.32.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106031",
-        "versionName": "1.6.31",
+        "versionCode": "106032",
+        "versionName": "1.6.32",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -41057,6 +41168,27 @@
             "name": "Moon Daisy Scans",
             "language": "tr",
             "homeUrl": "https://moondaisyscans.xyz"
+          }
+        ]
+      },
+      {
+        "name": "NabiManga",
+        "packageName": "eu.kanade.tachiyomi.extension.tr.nabimanga",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/ef55299/tachiyomi-tr.nabimanga-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/tr/nabimanga/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/ef55299/tachiyomi-tr.nabimanga-v1.6.1.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "5482001737512782358",
+            "name": "NabiManga",
+            "language": "tr",
+            "homeUrl": "https://nabimanga.com"
           }
         ]
       },
@@ -42114,13 +42246,13 @@
         "name": "Faust",
         "packageName": "eu.kanade.tachiyomi.extension.uk.faust",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/1284757-1/tachiyomi-uk.faust-v1.6.7.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/ef55299/tachiyomi-uk.faust-v1.6.8.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/uk/faust/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/1284757-1/tachiyomi-uk.faust-v1.6.7.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/ef55299/tachiyomi-uk.faust-v1.6.8.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106007",
-        "versionName": "1.6.7",
+        "versionCode": "106008",
+        "versionName": "1.6.8",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -43499,13 +43631,13 @@
         "name": "Seikowo",
         "packageName": "eu.kanade.tachiyomi.extension.vi.seikowo",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/9b6656f-2/tachiyomi-vi.seikowo-v1.6.7.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/ef55299/tachiyomi-vi.seikowo-v1.6.8.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/vi/seikowo/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/9b6656f-2/tachiyomi-vi.seikowo-v1.6.7.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/ef55299/tachiyomi-vi.seikowo-v1.6.8.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106007",
-        "versionName": "1.6.7",
+        "versionCode": "106008",
+        "versionName": "1.6.8",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -43520,13 +43652,13 @@
         "name": "SinhSieuSao",
         "packageName": "eu.kanade.tachiyomi.extension.vi.sinhsieusao",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/0a06b5f-3/tachiyomi-vi.sinhsieusao-v1.6.4.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/ef55299/tachiyomi-vi.sinhsieusao-v1.6.5.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/vi/sinhsieusao/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/0a06b5f-3/tachiyomi-vi.sinhsieusao-v1.6.4.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/ef55299/tachiyomi-vi.sinhsieusao-v1.6.5.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106004",
-        "versionName": "1.6.4",
+        "versionCode": "106005",
+        "versionName": "1.6.5",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
@@ -43562,13 +43694,13 @@
         "name": "SuicaoDex",
         "packageName": "eu.kanade.tachiyomi.extension.vi.suicaodex",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/0a06b5f-3/tachiyomi-vi.suicaodex-v1.6.3.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/ef55299/tachiyomi-vi.suicaodex-v1.6.4.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/vi/suicaodex/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/0a06b5f-3/tachiyomi-vi.suicaodex-v1.6.3.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/ef55299/tachiyomi-vi.suicaodex-v1.6.4.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106003",
-        "versionName": "1.6.3",
+        "versionCode": "106004",
+        "versionName": "1.6.4",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -43625,13 +43757,13 @@
         "name": "TheGioiTruyen",
         "packageName": "eu.kanade.tachiyomi.extension.vi.thegioitruyen",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/0a06b5f-3/tachiyomi-vi.thegioitruyen-v1.6.1.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/ef55299/tachiyomi-vi.thegioitruyen-v1.6.2.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/vi/thegioitruyen/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/0a06b5f-3/tachiyomi-vi.thegioitruyen-v1.6.1.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/ef55299/tachiyomi-vi.thegioitruyen-v1.6.2.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106001",
-        "versionName": "1.6.1",
+        "versionCode": "106002",
+        "versionName": "1.6.2",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
