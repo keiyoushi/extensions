@@ -8865,13 +8865,13 @@
         "name": "Tappytoon",
         "packageName": "eu.kanade.tachiyomi.extension.all.tappytoon",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/19bb42f-0/tachiyomi-all.tappytoon-v1.6.7.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/1dea1cc/tachiyomi-all.tappytoon-v1.6.8.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/tappytoon/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/19bb42f-0/tachiyomi-all.tappytoon-v1.6.7.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/1dea1cc/tachiyomi-all.tappytoon-v1.6.8.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106007",
-        "versionName": "1.6.7",
+        "versionCode": "106008",
+        "versionName": "1.6.8",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -9290,6 +9290,27 @@
             "name": "Twicomi",
             "language": "all",
             "homeUrl": "https://twicomi.com"
+          }
+        ]
+      },
+      {
+        "name": "X/Twitter",
+        "packageName": "eu.kanade.tachiyomi.extension.all.twitter",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/1dea1cc/tachiyomi-all.twitter-v1.6.0.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/twitter/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/1dea1cc/tachiyomi-all.twitter-v1.6.0.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106000",
+        "versionName": "1.6.0",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "9059534917929344604",
+            "name": "X/Twitter",
+            "language": "all",
+            "homeUrl": "https://x.com"
           }
         ]
       },
@@ -12930,13 +12951,13 @@
         "name": "BatCave",
         "packageName": "eu.kanade.tachiyomi.extension.en.batcave",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/8ca05b7/tachiyomi-en.batcave-v1.6.16.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/1dea1cc/tachiyomi-en.batcave-v1.6.17.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/batcave/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/8ca05b7/tachiyomi-en.batcave-v1.6.16.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/1dea1cc/tachiyomi-en.batcave-v1.6.17.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106016",
-        "versionName": "1.6.16",
+        "versionCode": "106017",
+        "versionName": "1.6.17",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -27776,23 +27797,23 @@
         ]
       },
       {
-        "name": "Rimu Scans",
+        "name": "Devil Scan",
         "packageName": "eu.kanade.tachiyomi.extension.fr.rimuscans",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/19bb42f-1/tachiyomi-fr.rimuscans-v1.6.5.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/1dea1cc/tachiyomi-fr.rimuscans-v1.6.6.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/fr/rimuscans/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/19bb42f-1/tachiyomi-fr.rimuscans-v1.6.5.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/1dea1cc/tachiyomi-fr.rimuscans-v1.6.6.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106005",
-        "versionName": "1.6.5",
+        "versionCode": "106006",
+        "versionName": "1.6.6",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
             "id": "203984087587807085",
-            "name": "Rimu Scans",
+            "name": "Devil Scan",
             "language": "fr",
-            "homeUrl": "https://rimucomics.com"
+            "homeUrl": "https://devilscan.com"
           }
         ]
       },
@@ -30104,13 +30125,13 @@
         "name": "Softkomik",
         "packageName": "eu.kanade.tachiyomi.extension.id.softkomik",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/19bb42f-1/tachiyomi-id.softkomik-v1.6.8.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/1dea1cc/tachiyomi-id.softkomik-v1.6.9.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/id/softkomik/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/19bb42f-1/tachiyomi-id.softkomik-v1.6.8.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/1dea1cc/tachiyomi-id.softkomik-v1.6.9.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106008",
-        "versionName": "1.6.8",
+        "versionCode": "106009",
+        "versionName": "1.6.9",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -33121,13 +33142,13 @@
         "name": "Nicomanga",
         "packageName": "eu.kanade.tachiyomi.extension.ja.nicomanga",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/19bb42f-1/tachiyomi-ja.nicomanga-v1.6.18.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/1dea1cc/tachiyomi-ja.nicomanga-v1.6.19.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/nicomanga/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/19bb42f-1/tachiyomi-ja.nicomanga-v1.6.18.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/1dea1cc/tachiyomi-ja.nicomanga-v1.6.19.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106018",
-        "versionName": "1.6.18",
+        "versionCode": "106019",
+        "versionName": "1.6.19",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -42225,13 +42246,13 @@
         "name": "DGManga",
         "packageName": "eu.kanade.tachiyomi.extension.uk.dgmanga",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/1284757-1/tachiyomi-uk.dgmanga-v1.6.6.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/1dea1cc/tachiyomi-uk.dgmanga-v1.6.7.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/uk/dgmanga/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/1284757-1/tachiyomi-uk.dgmanga-v1.6.6.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/1dea1cc/tachiyomi-uk.dgmanga-v1.6.7.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106006",
-        "versionName": "1.6.6",
+        "versionCode": "106007",
+        "versionName": "1.6.7",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -42288,13 +42309,13 @@
         "name": "HoneyManga",
         "packageName": "eu.kanade.tachiyomi.extension.uk.honeymanga",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/19bb42f-2/tachiyomi-uk.honeymanga-v1.6.14.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/1dea1cc/tachiyomi-uk.honeymanga-v1.6.15.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/uk/honeymanga/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/19bb42f-2/tachiyomi-uk.honeymanga-v1.6.14.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/1dea1cc/tachiyomi-uk.honeymanga-v1.6.15.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106014",
-        "versionName": "1.6.14",
+        "versionCode": "106015",
+        "versionName": "1.6.15",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -42393,13 +42414,13 @@
         "name": "Zenko",
         "packageName": "eu.kanade.tachiyomi.extension.uk.zenko",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/19bb42f-2/tachiyomi-uk.zenko-v1.6.11.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/1dea1cc/tachiyomi-uk.zenko-v1.6.12.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/uk/zenko/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/19bb42f-2/tachiyomi-uk.zenko-v1.6.11.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/1dea1cc/tachiyomi-uk.zenko-v1.6.12.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106011",
-        "versionName": "1.6.11",
+        "versionCode": "106012",
+        "versionName": "1.6.12",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -43027,13 +43048,13 @@
         "name": "LXManga",
         "packageName": "eu.kanade.tachiyomi.extension.vi.lxhentai",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/19bb42f-2/tachiyomi-vi.lxhentai-v1.6.50.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/1dea1cc/tachiyomi-vi.lxhentai-v1.6.51.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/vi/lxhentai/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/19bb42f-2/tachiyomi-vi.lxhentai-v1.6.50.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/1dea1cc/tachiyomi-vi.lxhentai-v1.6.51.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106050",
-        "versionName": "1.6.50",
+        "versionCode": "106051",
+        "versionName": "1.6.51",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
