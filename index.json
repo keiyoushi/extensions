@@ -12951,13 +12951,13 @@
         "name": "BatCave",
         "packageName": "eu.kanade.tachiyomi.extension.en.batcave",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/a7ee475/tachiyomi-en.batcave-v1.6.19.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/b2b4891/tachiyomi-en.batcave-v1.6.20.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/batcave/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/a7ee475/tachiyomi-en.batcave-v1.6.19.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/b2b4891/tachiyomi-en.batcave-v1.6.20.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106019",
-        "versionName": "1.6.19",
+        "versionCode": "106020",
+        "versionName": "1.6.20",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
